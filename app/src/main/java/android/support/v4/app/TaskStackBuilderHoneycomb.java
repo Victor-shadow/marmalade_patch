@@ -1,0 +1,15 @@
+package android.support.v4.app;
+
+import android.app.PendingIntent;
+import android.content.Context;
+import android.content.Intent;
+
+/* JADX INFO: loaded from: /home/student/Downloads/Shadow_Fight_PvP_decompiled/smali/android/support/v4/app/TaskStackBuilderHoneycomb.smali */
+class TaskStackBuilderHoneycomb {
+    TaskStackBuilderHoneycomb() {
+    }
+
+    public static PendingIntent getActivitiesPendingIntent(Context context, int requestCode, Intent[] intents, int flags) {
+        return PendingIntent.getActivities(context, requestCode, intents, flags);
+    }
+}

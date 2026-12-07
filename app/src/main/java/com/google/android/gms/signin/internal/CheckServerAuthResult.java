@@ -1,0 +1,31 @@
+package com.google.android.gms.signin.internal;
+
+import android.os.Parcel;
+import android.os.Parcelable;
+import com.google.android.gms.common.api.Scope;
+import com.google.android.gms.common.internal.safeparcel.SafeParcelable;
+import java.util.List;
+
+/* JADX INFO: loaded from: /home/student/Downloads/Shadow_Fight_PvP_decompiled/smali/com/google/android/gms/signin/internal/CheckServerAuthResult.smali */
+public class CheckServerAuthResult implements SafeParcelable {
+    public static final Parcelable.Creator<CheckServerAuthResult> CREATOR = new zzc();
+    final int mVersionCode;
+    final boolean zzbhf;
+    final List<Scope> zzbhg;
+
+    CheckServerAuthResult(int i, boolean z, List<Scope> list) {
+        this.mVersionCode = i;
+        this.zzbhf = z;
+        this.zzbhg = list;
+    }
+
+    @Override // android.os.Parcelable
+    public int describeContents() {
+        return 0;
+    }
+
+    @Override // android.os.Parcelable
+    public void writeToParcel(Parcel parcel, int i) {
+        zzc.zza(this, parcel, i);
+    }
+}
